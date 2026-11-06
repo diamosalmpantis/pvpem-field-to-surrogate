@@ -1,0 +1,10 @@
+# Core scientific stack (Layer 2 physics + both surrogates)
+numpy
+pandas
+matplotlib
+openpyxl          # required by pandas to read the .xlsx dataset
+scikit-learn
+
+# Layer 3 surrogates (install the one you need)
+tensorflow        # pinn_2stage.py  (2-PINN)
+torch             # pitan_temporal.py  (PITAN)
